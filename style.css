@@ -1,0 +1,105 @@
+.box {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  background-color: rebeccapurple;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+}
+.ob9 {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(95, 15, 170);
+  top: 40%;
+  left: 15%;
+  position: absolute;
+  animation: move 4s linear infinite;
+}
+.ob8 {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(56, 15, 170);
+  top: 10%;
+  left: 15%;
+  position: absolute;
+  animation: move 2s linear infinite;
+}
+
+.ob7 {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(15, 170, 131);
+  top: 50%;
+  left: 15%;
+  position: absolute;
+  animation: move 2s linear infinite;
+}
+
+.ob6 {
+  width: 150px;
+  height: 100px;
+  background-color: rgb(79, 8, 97);
+  top: 60%;
+  left: 15%;
+  position: absolute;
+  animation: move 12s linear infinite;
+}
+.ob5 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(184, 40, 14);
+  top: 75%;
+  left: 15%;
+  position: absolute;
+  animation: move 5s linear infinite;
+}
+
+.ob4 {
+  width: 150px;
+  height: 100px;
+  background-color: rgb(91, 97, 8);
+  top: 5%;
+  left: 15%;
+  position: absolute;
+  animation: move 5s linear infinite;
+}
+.ob2 {
+  width: 150px;
+  height: 100px;
+  background-color: rgb(15, 45, 65);
+  top: 50%;
+  left: 20%;
+  position: absolute;
+  animation: move 7s linear infinite;
+}
+
+.ob1 {
+  width: 150px;
+  height: 100px;
+  background-color: darkblue;
+  top: 20%;
+  left: 25%;
+  position: absolute;
+  animation: move 10s linear infinite;
+}
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+
+  height: 100%;
+  width: 100%;
+  background-color: rgb(32, 25, 25);
+}
+@keyframes move {
+  0% {
+    left: 0px;
+  }
+  100% {
+    left: 100%;
+  }
+}
